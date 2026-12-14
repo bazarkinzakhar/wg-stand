@@ -1,0 +1,15 @@
+endpoint = "192.0.2.1"
+port = 51820
+gateway = "10.77.0.1"
+pool = "10.77.0.0/24"
+routes = ["10.80.20.0/24"]
+zone = "stand.test"
+dns = "10.80.20.53"
+host = "api.stand.test"
+address = "10.80.20.15"
+service_port = 8080
+mtu = 1380
+
+[clients]
+build = "10.77.0.2"
+qa = "10.77.0.3"
